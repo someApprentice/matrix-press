@@ -1,0 +1,21 @@
+{
+  "name": "matrixpress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@wordpress/scripts": "^31.3.0"
+  },
+  "dependencies": {
+    "jquery.terminal": "^2.45.2",
+    "path-browserify": "^1.0.1",
+    "yargs": "^18.0.0"
+  }
+}
